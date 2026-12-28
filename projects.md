@@ -12,7 +12,7 @@ A collection of my projects and work.
 ---
 
 <a href="/projects/qcft">
-  <img src="pictures/QVFT_banner.jpg" alt="Queer Coded Fortune Teller" width="400"/>
+  <img src="pictures/QCFT_banner.jpg" alt="Queer Coded Fortune Teller" width="400"/>
 </a>
 
 ## [Queer Coded Fortune Teller](/projects/qcft)
