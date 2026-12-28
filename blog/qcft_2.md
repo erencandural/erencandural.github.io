@@ -1,4 +1,13 @@
-# [QCFT] There's a PCB Now
+---
+layout: default
+title: QCFT There's a PCB Now
+---
+
+[Home](/) | [Blog](/blog) | [Projects](/projects) | [Resume](/resume)
+
+# QCFT: There's a PCB Now
+
+![Holding the PCB](/pictures/PCB.jpg)
 
 Some months have passed since I updated the Queer Coded Fortune Teller. In this time period I've worked mainly on designing a PCB for the project.
 Even though I've dabbled with PCB design here and there in the past, I had never had something manufactured, and mostly stuck to realizing designs on protoboards for fear of getting absolutely everything wrong and wasting time, money and components.
@@ -10,6 +19,10 @@ Since I'm not an electrical engineer by training, I decided to use Claude to hel
 ## Requirement Definition
 
 When starting from scratch, I had several requirements.
+
+- I should be able to design everywhere.
+
+I'm doing this project on top of my daily job, as a learning experience. I work as an external consultant so I can't be bringing my personal computer to the client's office nor do I want to carry multiple computers. Therefore, even though I love and support KiCAD, I chose to use EasyEDA Std Edition from the browser, which also meant I could look up parts directly from LCSC easily.
 
 - The board must be powered by USB-C Power Delivery.
 
@@ -43,7 +56,18 @@ I'm always fascinated with how the silkscreen art complements the functional des
 
 ## Finishing the Circuit Design and Manufacturing
 
+![The finished setup](/pictures/QCFTwPCB.jpg)
+
 After a lengthy and iterative component selection process, doing the layout and checking (and then double checking and then triple checking) for errors with Claude, I finally had my board manufactured with JLCPCB. This is where I learned that most of the cost came from shipping and handling, not the PCBA. After opting to have only the top-side components assembled and solder the bottom THT on my own, I placed my order and patiently waited for my boards. I was pretty much numb with anxiety in those days. All in all, I started designing the PCB in September 2026 and had the finished working circuit in my hand by October 2026.
 
 When I finally plugged the board in for the first time, it negotiated 9V and every 5V rail measured exactly as it should. When I saw that the fortune teller was working, I was simply ecstatic. I can say that I was riding the high of having a board I designed in my hands for at least two weeks.
 With that, I concluded the electronics part of the Queer Coded Fortune Teller project, and started designing the enclosure.
+
+The video of the QCFT working with the designed PCB can be seen below:
+
+<iframe width="560" height="315" 
+  src="https://youtube.com/shorts/HY_SGbyyyK4" 
+  frameborder="0" 
+  allowfullscreen>
+</iframe>
+> QCFT w PCB

@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Teleoperation of a Robotic Arm Using a Glove with Multi-modal Feedback
+title: Queer Coded Fortune Teller: Introduction
 ---
 
 [Home](/) | [Blog](/blog) | [Projects](/projects) | [Resume](/resume)
