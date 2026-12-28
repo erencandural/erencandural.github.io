@@ -1,0 +1,12 @@
+---
+---
+
+@import "jekyll-theme-minimal";
+
+// Embedded videos have a fixed 560x315 size, which is wider than a phone
+// screen and made the whole page scroll sideways. Scale them down to fit.
+iframe {
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+}
