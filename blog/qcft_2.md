@@ -66,7 +66,7 @@ With that, I concluded the electronics part of the Queer Coded Fortune Teller pr
 The video of the QCFT working with the designed PCB can be seen below:
 
 <iframe width="560" height="315" 
-  src="https://youtube.com/shorts/HY_SGbyyyK4" 
+  src="https://www.youtube.com/embed/HY_SGbyyyK4" 
   frameborder="0" 
   allowfullscreen>
 </iframe>
