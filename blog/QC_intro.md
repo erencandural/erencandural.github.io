@@ -7,6 +7,7 @@ title: Queer Coded Fortune Teller: Introduction
 
 # Queer Coded Fortune Teller: Introduction
 
+(First published 30/01/2026, last edited on 28/12/2026)
 Whenever there’s a talk about astrological signs and how they work, a response I always hear is, “So what, if I were born a minute later I would have been born under another sign?” and the answer is yes! I find it absolutely charming that the alignment of stars and planets at the moment of our birth makes up little traits that we can then use as excuses. We may be two-faced, but only because we’re Geminis, or we might be non-confrontational because our Mars sign is Virgo. It’s almost like the entire universe is cheering for us from the moment we’re born.
 
 This is why I was always fascinated by the prospect of randomness and fortune telling. In Turkey, we tell fortunes from Turkish coffee cups, and I can’t help but wonder whether the sip I just took will result in a new romantic prospect or my downfall. Moreover, in cartomancy, it is said that one should take note of the cards that fall while shuffling the deck, as it also means that that card is linked to our future. Once again, all these little actions, whether it be a sip from a coffee cup or a card falling, feel like the universe is trying to cheer us on towards our “destiny”.

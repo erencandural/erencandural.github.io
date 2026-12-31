@@ -16,14 +16,15 @@ title: Blog
 ## [QCFT: There's a PCB Now](/blog/qcft_2.md)
 
 Second dev-log for the Queer Coded Fortune Teller where I explain my process in designing the PCB.
+**Concepts:** PCB Design, EasyEDA, fortune teller
 
-## **Concepts:** PCB Design, EasyEDA, fortune teller
+---
 
 <a href="/blog/qcft_1">
-  <img src="pictures/RPi_screen.png.jpg" alt="QCFT: The Basic Software" width="400"/>
+  <img src="pictures/RPi_screen.png" alt="QCFT: The Bare-bones Application" width="400"/>
 </a>
 
-## [QCFT: The Barebones Application](/blog/qcft_1.md)
+## [QCFT: The Bare-bones Application](/blog/qcft_1.md)
 
 First dev-log for the Queer Coded Fortune Teller where I explain the bare bones app.
 
