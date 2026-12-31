@@ -7,6 +7,7 @@ title: QCFT There's a PCB Now
 
 # QCFT: There's a PCB Now
 
+(First published 28/12/2026, last edited on 28/12/2026)
 ![Holding the PCB](/pictures/PCB.jpg)
 
 Some months have passed since I updated the Queer Coded Fortune Teller. In this time period I've worked mainly on designing a PCB for the project.
